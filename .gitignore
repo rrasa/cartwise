@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.zip
+*.csv
+__pycache__/
+.vercel
