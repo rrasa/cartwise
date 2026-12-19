@@ -1,6 +1,17 @@
 # Cartwise · E-Commerce Intelligence
 
-[**Buka dashboard**](https://cartwise-vert.vercel.app) · [Analisis Python](analysis/run.py) · [Data Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+[**Buka dashboard**](https://cartwise-vert.vercel.app) · [Analisis Python](analysis/run.py) · [Data Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) · [Notebook](analysis-check.ipynb) · [CI](https://github.com/rrasa/cartwise/actions/workflows/check-results.yml)
+
+**Apakah Prophet lebih akurat daripada pola mingguan untuk penjualan 30 hari?**
+
+Pola tujuh hari menghasilkan WAPE 18,75%, lebih rendah daripada Prophet 24,93%. Perbandingan memakai satu periode uji 30 hari. Uji beberapa periode sebelum memilih model.
+
+<details>
+<summary>Periksa angka di atas</summary>
+
+Dari folder utama repo, jalankan `python verify_results.py` (Python 3.10+). Pemeriksaan memakai data olahan di repo. Skor tersimpan dibaca dari ekspor model. Skrip ini tidak melatih ulang model atau memvalidasi sumber mentah.
+
+</details>
 
 Bagaimana penjualan berubah, siapa yang kembali berbelanja, dan produk mana yang sering dibeli bersama? Cartwise mengeksplorasi 96.220 pesanan Olist di Brasil dari 15 September 2016 sampai 24 Agustus 2018. Pilih kartu metrik untuk mengubah grafik, bandingkan periode 30, 90 atau 180 hari, lalu ekspor hasil ke CSV.
 
