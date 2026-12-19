@@ -1,6 +1,8 @@
 # Cartwise · E-Commerce Intelligence
 
-[**Buka dashboard**](https://cartwise-vert.vercel.app) · [Analisis Python](analysis/run.py) · [Data Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) · [Notebook](analysis-check.ipynb) · [CI](https://github.com/rrasa/cartwise/actions/workflows/check-results.yml)
+[![Lihat Notebook Kaggle](https://img.shields.io/badge/Lihat%20Notebook%20Kaggle-152844?style=for-the-badge&logo=kaggle&logoColor=40C4FF)](https://www.kaggle.com/code/rasyasamrid/olist-can-a-weekly-baseline-beat-prophet)
+
+[**Buka dashboard**](https://cartwise-vert.vercel.app) · [Analisis Python](analysis/run.py) · [Data Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) · [GitHub Notebook](analysis-check.ipynb) · [CI](https://github.com/rrasa/cartwise/actions/workflows/check-results.yml)
 
 **Apakah Prophet lebih akurat daripada pola mingguan untuk penjualan 30 hari?**
 
